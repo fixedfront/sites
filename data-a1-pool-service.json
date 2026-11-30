@@ -63,6 +63,6 @@
     "hosting": "Hosting: free for the first year, then $49/month"
   },
   "checkout_url": "none",
-  "call_url": "https://calendly.com/deductback/website",
+  "call_url": "mailto:hello@fixedfront.com",
   "form_endpoint": "#"
 }
