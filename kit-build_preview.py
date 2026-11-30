@@ -20,6 +20,9 @@ The preview bar is the only price on the page. It reads "$795 today, then $49 a 
 data file sets "pricing". "pricing.setup" and "pricing.hosting" are display strings joined as
 "{setup}. {hosting}." A non-blank "pricing.line" is that whole sentence instead. Blank or missing
 pricing leaves the default sentence, so other sites rebuild unchanged.
+
+The preview-bar call button uses a data file's call_url. When call_url is missing, the default is
+mailto:hello@fixedfront.com.
 """
 import json, sys, html, re, os
 
@@ -115,7 +118,7 @@ def render(d, slug=''):
         'reviews_lead': reviews_lead, 'services_lead': d['services_lead'],
         'why_lead': d['why_lead'], 'area_lead': d['area_lead'], 'address': d.get('address') or '', 'email': d.get('email') or '',
         'year': d.get('year', '2026'), 'license_line': d.get('license_line', ''),
-        'checkout_url': checkout_url(d, slug), 'call_url': d.get('call_url', '#'),
+        'checkout_url': checkout_url(d, slug), 'call_url': d.get('call_url', 'mailto:hello@fixedfront.com'),
         'price_line': price_line(d),
         'form_endpoint': d.get('form_endpoint', '#'), 'brand': d.get('brand', 'Fixedfront'),
     }
