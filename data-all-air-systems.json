@@ -1,0 +1,55 @@
+{
+  "name": "All-Air Systems",
+  "short_name": "All-Air Systems",
+  "tagline": "Residential heating and air conditioning in the Cockeysville area",
+  "meta_description": "Residential heating and air conditioning service, maintenance and installation. 74 Google reviews, 4.8 stars. Call (410) 877-6100.",
+  "phone": "(410) 877-6100",
+  "email": "hvac@all-airsystems.com",
+  "address": "18 Lauriann Court, Parkton, MD 21120",
+  "headline": "Residential heating and cooling in the Cockeysville area.",
+  "subhead": "A residential HVAC company listed in Cockeysville/Parkton. Rated 4.8 from 74 Google reviews.",
+  "rating": "4.8",
+  "review_count": "74",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Baltimore Co",
+  "trust3_big": [
+    "4.8",
+    "74",
+    "Residential"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Focus (listing)"
+  ],
+  "services_lead": "Service, maintenance, and installation of residential heating and air conditioning systems, including heat pumps, as described on the public listing.",
+  "services": [
+    {
+      "name": "Residential heating",
+      "blurb": "Residential heating service, maintenance, and installation, per the public listing description."
+    },
+    {
+      "name": "Air conditioning",
+      "blurb": "Residential air conditioning service, maintenance, and installation."
+    },
+    {
+      "name": "Heat pumps",
+      "blurb": "Heat pumps are among the system types listed in the public description."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Listed in the Cockeysville/Parkton area of Baltimore County.",
+  "areas": [
+    "Cockeysville",
+    "Parkton"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

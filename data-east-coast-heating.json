@@ -1,0 +1,59 @@
+{
+  "name": "East Coast Heating and Cooling",
+  "short_name": "East Coast Heating and Cooling",
+  "tagline": "Residential and commercial HVAC in Rosedale",
+  "meta_description": "HVAC installation and maintenance for homes and businesses in Rosedale and Baltimore. 58 Google reviews, 4.9 stars. Call (443) 813-0267.",
+  "phone": "(443) 813-0267",
+  "email": "gbarnhart@ecoastheatingandcooling.com",
+  "address": "8969 A-B Yellow Brick Road, Rosedale, MD 21237",
+  "headline": "HVAC installation and maintenance in Rosedale.",
+  "subhead": "A Rosedale HVAC company serving residential and commercial equipment. Rated 4.9 from 58 Google reviews.",
+  "rating": "4.9",
+  "review_count": "58",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Baltimore Co",
+  "trust3_big": [
+    "4.9",
+    "58",
+    "Rosedale"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Based in"
+  ],
+  "services_lead": "Residential and commercial HVAC installation, servicing of existing units, ventilation, and fabrication, plus 24/7 emergency service as stated on the site.",
+  "services": [
+    {
+      "name": "HVAC installation",
+      "blurb": "Installation of new residential and commercial units, as described on the company site."
+    },
+    {
+      "name": "Service and maintenance",
+      "blurb": "Servicing of existing units."
+    },
+    {
+      "name": "Ventilation and fabrication",
+      "blurb": "Ventilation and fabrication are mentioned on the homepage."
+    },
+    {
+      "name": "Emergency service",
+      "blurb": "The site states 24/7 emergency services."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Rosedale, serving Baltimore.",
+  "areas": [
+    "Rosedale",
+    "Baltimore"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

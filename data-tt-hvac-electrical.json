@@ -1,0 +1,52 @@
+{
+  "name": "T&T HVAC and Electrical, LLC",
+  "short_name": "T&T HVAC and Electrical",
+  "tagline": "HVAC and electrical work in the Washington, D.C. metro area",
+  "meta_description": "HVAC and electrical products and services in the Washington, D.C. metropolitan area. 95 Google reviews, 4.9 stars. Call (301) 233-8509.",
+  "phone": "(301) 233-8509",
+  "email": "customerservice@tthvac.com",
+  "address": "3501 Ripplingbrook Court, Mitchellville, MD 20721",
+  "headline": "HVAC and electrical service in the Washington, D.C. area.",
+  "subhead": "An HVAC and electrical company listed in Upper Marlboro/Mitchellville. Rated 4.9 from 95 Google reviews.",
+  "rating": "4.9",
+  "review_count": "95",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Prince George's",
+  "trust3_big": [
+    "4.9",
+    "95",
+    "PG County"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Listed in"
+  ],
+  "services_lead": "HVAC and electrical products and services for families and businesses in the Washington, D.C. metropolitan area, per the public listing description.",
+  "services": [
+    {
+      "name": "HVAC",
+      "blurb": "HVAC products and services, per the public listing description."
+    },
+    {
+      "name": "Electrical",
+      "blurb": "Electrical products and services, per the public listing description."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Listed in Upper Marlboro/Mitchellville, serving the Washington, D.C. metropolitan area.",
+  "areas": [
+    "Upper Marlboro",
+    "Mitchellville",
+    "Washington, D.C. metro"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

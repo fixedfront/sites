@@ -1,0 +1,58 @@
+{
+  "name": "Tomas Construction LLC",
+  "short_name": "Tomas Construction",
+  "tagline": "Renovations and remodeling in Laurel",
+  "meta_description": "Custom renovations, basements, kitchens and bathrooms in Laurel, MD. 34 Google reviews, 5.0 stars. Call (443) 326-7732.",
+  "phone": "(443) 326-7732",
+  "email": "tomasconstructionllc@yahoo.com",
+  "address": "6416 McCahill Dr, Laurel, MD 20707",
+  "headline": "Renovations and remodeling in Laurel.",
+  "subhead": "A licensed renovation contractor in Laurel. Rated 5.0 from 34 Google reviews.",
+  "rating": "5.0",
+  "review_count": "34",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Prince George's",
+  "trust3_big": [
+    "5.0",
+    "34",
+    "MHIC #138538"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Maryland license"
+  ],
+  "services_lead": "Custom home renovations, basements, kitchen design, and bathroom remodeling.",
+  "services": [
+    {
+      "name": "Custom renovations",
+      "blurb": "Custom home renovations, as described on the company site."
+    },
+    {
+      "name": "Basements",
+      "blurb": "Basement work listed among the company services."
+    },
+    {
+      "name": "Kitchens",
+      "blurb": "Kitchen designing listed on the company site."
+    },
+    {
+      "name": "Bathroom remodeling",
+      "blurb": "Bathroom remodeling listed on the company site."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Laurel.",
+  "areas": [
+    "Laurel"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "MHIC #138538",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

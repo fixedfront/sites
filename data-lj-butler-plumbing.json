@@ -1,0 +1,65 @@
+{
+  "name": "L J Butler Plumbing & Heating",
+  "short_name": "L J Butler Plumbing & Heating",
+  "tagline": "Plumbing and heating in Baltimore City, Baltimore and Harford Counties",
+  "meta_description": "Family-owned plumbing, heating and bathroom remodeling serving Baltimore City, Baltimore and Harford Counties. 101 Google reviews, 4.9 stars. Call (410) 485-7517.",
+  "phone": "(410) 485-7517",
+  "email": "corvetteweslo@gmail.com",
+  "address": "4213 Silver Spring Road, Perry Hall, MD 21128",
+  "headline": "Plumbing and heating in Baltimore and Harford Counties.",
+  "subhead": "A family-owned plumbing company in Perry Hall. Rated 4.9 from 101 Google reviews.",
+  "rating": "4.9",
+  "review_count": "101",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Baltimore Co",
+  "trust3_big": [
+    "4.9",
+    "101",
+    "Perry Hall"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Based in"
+  ],
+  "services_lead": "Sewer work, faucets, water heaters, heating, and bathroom remodeling.",
+  "services": [
+    {
+      "name": "Sewer service",
+      "blurb": "Cleaning, repair and replacement, as listed on the company site."
+    },
+    {
+      "name": "Faucets",
+      "blurb": "Faucet repair and installation."
+    },
+    {
+      "name": "Water heaters",
+      "blurb": "New water heater installations and upgrades."
+    },
+    {
+      "name": "Bathroom remodeling",
+      "blurb": "Bathroom remodeling is listed among the company services."
+    },
+    {
+      "name": "Heating services",
+      "blurb": "Heating services are listed in the site navigation."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Perry Hall, serving Baltimore City, Baltimore County, and Harford County.",
+  "areas": [
+    "Perry Hall",
+    "Baltimore City",
+    "Baltimore County",
+    "Harford County"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

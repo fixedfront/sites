@@ -1,0 +1,51 @@
+{
+  "name": "BW Plumbing & Drain",
+  "short_name": "BW Plumbing & Drain",
+  "tagline": "Plumbing and drain service in the Baltimore-Washington area",
+  "meta_description": "Plumbing and drain service in the Baltimore-Washington area. 127 Google reviews, 5.0 stars. Call (443) 418-6381.",
+  "phone": "(443) 418-6381",
+  "email": "bwplumbing.drain@gmail.com",
+  "address": "Pikesville, MD",
+  "headline": "Plumbing and drain work in the Baltimore-Washington area.",
+  "subhead": "A Pikesville plumbing and drain company. Rated 5.0 from 127 Google reviews.",
+  "rating": "5.0",
+  "review_count": "127",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Baltimore Co",
+  "trust3_big": [
+    "5.0",
+    "127",
+    "Pikesville"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Based in"
+  ],
+  "services_lead": "Pipe and drain work for properties in the Baltimore-Washington area.",
+  "services": [
+    {
+      "name": "Drain service",
+      "blurb": "Clogged drains and related drain work, as described on their Google Sites page."
+    },
+    {
+      "name": "Plumbing repair",
+      "blurb": "Leaky pipes and general plumbing service."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Pikesville, serving the Baltimore-Washington metropolitan area.",
+  "areas": [
+    "Pikesville",
+    "Baltimore-Washington"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

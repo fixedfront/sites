@@ -1,0 +1,76 @@
+{
+  "name": "Walter Brown Services",
+  "short_name": "Walter Brown Services",
+  "tagline": "Roofing and home exteriors in Howard County since 1946",
+  "meta_description": "Roofing, windows, doors, siding, skylights and gutters serving Howard County and nearby areas since 1946. 80 Google reviews, 5.0 stars. Call (410) 796-4322.",
+  "phone": "(410) 796-4322",
+  "email": "contactus@walterbrownservices.com",
+  "address": "5220 Washington Blvd, Halethorpe, MD 21227",
+  "headline": "Roofing and exteriors in Howard County, since 1946.",
+  "subhead": "A Halethorpe contractor serving Howard County and surrounding areas since 1946. Rated 5.0 from 80 Google reviews.",
+  "rating": "5.0",
+  "review_count": "80",
+  "review_source": "Google",
+  "years": "80",
+  "area_short": "Baltimore Co",
+  "trust3_big": [
+    "5.0",
+    "80",
+    "80"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Years since 1946"
+  ],
+  "services_lead": "Roofing installation and repairs, windows and doors, siding, skylights, gutters, and custom metal roof fabrication.",
+  "services": [
+    {
+      "name": "Roofing installation",
+      "blurb": "Roofing installation, as listed on the company site."
+    },
+    {
+      "name": "Roofing repairs",
+      "blurb": "Roofing repairs, including leak work."
+    },
+    {
+      "name": "Windows and doors",
+      "blurb": "Windows and doors installation."
+    },
+    {
+      "name": "Siding",
+      "blurb": "Siding installation."
+    },
+    {
+      "name": "Skylights and gutters",
+      "blurb": "Skylight installation and gutter services."
+    },
+    {
+      "name": "Custom metal roofing",
+      "blurb": "Custom metal roof fabrication is listed on the site."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Halethorpe, serving Howard County and surrounding areas.",
+  "areas": [
+    "Halethorpe",
+    "Howard County"
+  ],
+  "hours": [
+    [
+      "Monday to Friday",
+      "7:00 AM to 4:00 PM"
+    ],
+    [
+      "Saturday and Sunday",
+      "Closed"
+    ]
+  ],
+  "year": "2026",
+  "license_line": "MHIC #129129",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

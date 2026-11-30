@@ -1,0 +1,63 @@
+{
+  "name": "Anne Arundel Exteriors",
+  "short_name": "Anne Arundel Exteriors",
+  "tagline": "Decks, roofing, siding and gutters in Pasadena",
+  "meta_description": "Decks, screened porches, roofing, siding and gutters in Pasadena, MD. 58 Google reviews, 4.9 stars. Call (410) 215-0443.",
+  "phone": "(410) 215-0443",
+  "email": "jodykeefer@annearundelexteriors.com",
+  "address": "924 8th St, Pasadena, MD 21122",
+  "headline": "Decks, roofing, and exteriors in Pasadena.",
+  "subhead": "A deck and roofing contractor in Pasadena. Rated 4.9 from 58 Google reviews.",
+  "rating": "4.9",
+  "review_count": "58",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Anne Arundel",
+  "trust3_big": [
+    "4.9",
+    "58",
+    "MHIC #119250"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Maryland license"
+  ],
+  "services_lead": "Decks, screened porches, additions, fences, roofing, James Hardie siding, gutters, and other exterior work.",
+  "services": [
+    {
+      "name": "Decks and screened porches",
+      "blurb": "New decks and screened-in porches, as described on the company site."
+    },
+    {
+      "name": "Roofing and siding",
+      "blurb": "New roofs, roof repair, and siding, including James Hardie."
+    },
+    {
+      "name": "Gutters",
+      "blurb": "Gutters are listed among the exterior services."
+    },
+    {
+      "name": "Additions and fences",
+      "blurb": "Additions and fences are listed on the company site."
+    },
+    {
+      "name": "Masonry",
+      "blurb": "Masonry is listed among the exterior services."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Pasadena, Anne Arundel County.",
+  "areas": [
+    "Pasadena",
+    "Anne Arundel"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "MHIC #119250",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}
