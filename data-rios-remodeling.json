@@ -1,0 +1,70 @@
+{
+  "name": "Rios Remodeling LLC",
+  "short_name": "Rios Remodeling",
+  "tagline": "Remodeling in Elkridge and the DMV",
+  "meta_description": "Kitchen, bath, flooring, garages, patios, decks and exterior remodeling in Elkridge and the DMV. 62 Google reviews, 5.0 stars. Call (301) 532-5593.",
+  "phone": "(301) 532-5593",
+  "email": "riosremodelingllc21@gmail.com",
+  "address": "6775 Old Waterloo Rd, Elkridge, MD 21075",
+  "headline": "Home remodeling in Elkridge and nearby Maryland.",
+  "subhead": "A remodeling contractor in Elkridge. Rated 5.0 from 62 Google reviews.",
+  "rating": "5.0",
+  "review_count": "62",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Howard",
+  "trust3_big": [
+    "5.0",
+    "62",
+    "MHIC #146835"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Maryland license"
+  ],
+  "services_lead": "Kitchens, bathrooms, flooring and stairs, garages, patios and decks, interiors and exteriors, and concrete.",
+  "services": [
+    {
+      "name": "Kitchens",
+      "blurb": "Kitchen remodeling, as listed on the company site."
+    },
+    {
+      "name": "Bathrooms",
+      "blurb": "Bathroom remodeling."
+    },
+    {
+      "name": "Flooring and stairs",
+      "blurb": "Flooring and stairs work listed on the site."
+    },
+    {
+      "name": "Garages, patios and decks",
+      "blurb": "Garages, patios, and decks listed on the site."
+    },
+    {
+      "name": "Interiors and exteriors",
+      "blurb": "Interior and exterior remodeling listed on the site."
+    },
+    {
+      "name": "Concrete",
+      "blurb": "Concrete work listed on the site."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Elkridge, with the company site listing Anne Arundel, Baltimore, Carroll, Queen Anne\u2019s, Columbia, Harford, Towson, Rosedale, Washington, DC, Howard, and Northern Virginia.",
+  "areas": [
+    "Elkridge",
+    "Howard",
+    "Anne Arundel",
+    "Baltimore",
+    "Washington, DC"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "MHIC #146835",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

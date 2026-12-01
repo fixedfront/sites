@@ -1,0 +1,59 @@
+{
+  "name": "Ron Air Heating & Air Conditioning",
+  "short_name": "Ron Air",
+  "tagline": "Heating and air conditioning in Howard County since 1977",
+  "meta_description": "Family-owned HVAC service in Howard County since 1977. 76 Google reviews, 4.9 stars. Call (410) 988-9190.",
+  "phone": "(410) 988-9190",
+  "email": "ronairinc@verizon.net",
+  "address": "4830 Ten Oaks Rd, Dayton, MD 21036",
+  "headline": "HVAC in Howard County, since 1977.",
+  "subhead": "A family-owned heating and air conditioning company in Dayton. Rated 4.9 from 76 Google reviews.",
+  "rating": "4.9",
+  "review_count": "76",
+  "review_source": "Google",
+  "years": "49",
+  "area_short": "Howard",
+  "trust3_big": [
+    "4.9",
+    "76",
+    "49"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Years since 1977"
+  ],
+  "services_lead": "Air conditioning, heat pumps, gas furnaces, and indoor air quality.",
+  "services": [
+    {
+      "name": "Air conditioning",
+      "blurb": "Air conditioning services listed on the company site."
+    },
+    {
+      "name": "Heat pumps",
+      "blurb": "Heat pump services listed on the site."
+    },
+    {
+      "name": "Gas furnaces",
+      "blurb": "Gas furnace services listed on the site."
+    },
+    {
+      "name": "Indoor air quality",
+      "blurb": "Indoor air quality services listed on the site."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Dayton, serving the Howard County area.",
+  "areas": [
+    "Dayton",
+    "Howard County"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "HVACR #9509",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

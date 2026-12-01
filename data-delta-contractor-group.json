@@ -1,0 +1,59 @@
+{
+  "name": "DELTA CONTRACTOR GROUP",
+  "short_name": "Delta Contractor Group",
+  "tagline": "Remodeling and general contracting in Capitol Heights",
+  "meta_description": "Remodeling, bathroom work, flooring and general contracting in Capitol Heights, MD. 39 Google reviews, 5.0 stars. Call (240) 510-8055.",
+  "phone": "(240) 510-8055",
+  "email": "info@deltacontractogroup.com",
+  "address": "1519 Ruston Ave, Capitol Heights, MD 20743",
+  "headline": "Remodeling and general contracting in Capitol Heights.",
+  "subhead": "A Capitol Heights remodeling and construction company. Rated 5.0 from 39 Google reviews.",
+  "rating": "5.0",
+  "review_count": "39",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Prince George's",
+  "trust3_big": [
+    "5.0",
+    "39",
+    "MHIC #150628"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Maryland license"
+  ],
+  "services_lead": "General contracting, bathroom remodeling, and flooring, as described on the company site.",
+  "services": [
+    {
+      "name": "General contracting",
+      "blurb": "General contracting services described on the company homepage."
+    },
+    {
+      "name": "Bathroom remodeling",
+      "blurb": "Bathroom remodeling is listed among the site services."
+    },
+    {
+      "name": "Flooring",
+      "blurb": "Flooring is listed among the site services."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Capitol Heights.",
+  "areas": [
+    "Capitol Heights"
+  ],
+  "hours": [
+    [
+      "Published on the company site",
+      "8:30 AM to 5:00 PM"
+    ]
+  ],
+  "year": "2026",
+  "license_line": "MHIC #150628",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

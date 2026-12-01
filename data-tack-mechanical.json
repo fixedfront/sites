@@ -1,0 +1,63 @@
+{
+  "name": "Tack Mechanical LLC",
+  "short_name": "Tack Mechanical",
+  "tagline": "HVAC service and installation in the Baltimore area",
+  "meta_description": "Family-owned HVAC service and installation for homes and businesses in the Baltimore area. 59 Google reviews, 4.8 stars. Call (443) 591-1625.",
+  "phone": "(443) 591-1625",
+  "email": "ceaira@tackmechanical.com",
+  "address": "1113 North Point Rd, Dundalk, MD 21222",
+  "headline": "HVAC service and installation in the Baltimore area.",
+  "subhead": "A family-owned Baltimore-area HVAC company. Rated 4.8 from 59 Google reviews.",
+  "rating": "4.8",
+  "review_count": "59",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Baltimore Co",
+  "trust3_big": [
+    "4.8",
+    "59",
+    "HVACR #88375"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Maryland license"
+  ],
+  "services_lead": "HVAC installation, maintenance, cooling, heating, and water heaters, as listed on the company site.",
+  "services": [
+    {
+      "name": "Installation",
+      "blurb": "HVAC installation, listed on the company site."
+    },
+    {
+      "name": "Maintenance",
+      "blurb": "HVAC maintenance, listed on the company site."
+    },
+    {
+      "name": "Cooling",
+      "blurb": "Cooling service, listed on the company site."
+    },
+    {
+      "name": "Heating",
+      "blurb": "Heating service, listed on the company site."
+    },
+    {
+      "name": "Water heaters",
+      "blurb": "Water heaters are listed on the company site."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Listed in Dundalk, serving the Baltimore area.",
+  "areas": [
+    "Dundalk",
+    "Baltimore"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "HVACR #88375",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

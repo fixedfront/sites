@@ -1,0 +1,66 @@
+{
+  "name": "Zepp Plumbing & Heating Inc",
+  "short_name": "Zepp Plumbing & Heating",
+  "tagline": "Plumbing and heating in Clarksville",
+  "meta_description": "Plumbing, water treatment, water heaters, well and septic, and gas piping in Clarksville, MD. 76 Google reviews, 4.6 stars. Call (410) 531-6712.",
+  "phone": "(410) 531-6712",
+  "email": "angelina@zeppplumbing.com",
+  "address": "5820 Clarksville Square Dr, Clarksville, MD 21029",
+  "headline": "Plumbing and heating in Clarksville.",
+  "subhead": "A Clarksville plumbing and heating company that states over 45 years of experience. Rated 4.6 from 76 Google reviews.",
+  "rating": "4.6",
+  "review_count": "76",
+  "review_source": "Google",
+  "years": "45+",
+  "area_short": "Howard",
+  "trust3_big": [
+    "4.6",
+    "76",
+    "45+"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Years (site wording)"
+  ],
+  "services_lead": "General plumbing, water treatment, water heaters, well and septic, gas piping, and remodeling.",
+  "services": [
+    {
+      "name": "General plumbing",
+      "blurb": "General plumbing services listed on the company site."
+    },
+    {
+      "name": "Water treatment",
+      "blurb": "Water treatment services listed on the site."
+    },
+    {
+      "name": "Water heaters",
+      "blurb": "Water heater work listed on the site."
+    },
+    {
+      "name": "Well and septic",
+      "blurb": "Well and septic services listed on the site."
+    },
+    {
+      "name": "Gas piping",
+      "blurb": "Gas piping is listed among the company services."
+    },
+    {
+      "name": "Repair and remodeling",
+      "blurb": "Repair and remodeling is listed in the site navigation."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Clarksville.",
+  "areas": [
+    "Clarksville"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

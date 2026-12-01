@@ -1,0 +1,79 @@
+{
+  "name": "Gary P. Frank, Inc.",
+  "short_name": "Gary P. Frank",
+  "tagline": "Heating, cooling and generators in Bethesda since 1986",
+  "meta_description": "HVAC, generators, boilers and water heaters in Bethesda and the Washington area since 1986. 83 Google reviews, 4.7 stars. Call (301) 493-5766.",
+  "phone": "(301) 493-5766",
+  "email": "info@garypfrank.com",
+  "address": "8918 Ridge Place, Bethesda, MD 20817",
+  "headline": "Heating, cooling and generators in Bethesda, since 1986.",
+  "subhead": "An HVAC and generator company serving the Washington metropolitan area since 1986. Rated 4.7 from 83 Google reviews.",
+  "rating": "4.7",
+  "review_count": "83",
+  "review_source": "Google",
+  "years": "40",
+  "area_short": "Montgomery",
+  "trust3_big": [
+    "4.7",
+    "83",
+    "40"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Years since 1986"
+  ],
+  "services_lead": "Heating and cooling, generators, boilers, water heaters, and EV chargers.",
+  "services": [
+    {
+      "name": "Heating and cooling",
+      "blurb": "Residential HVAC sales, service, and maintenance."
+    },
+    {
+      "name": "Generator services",
+      "blurb": "Generator service, including check-ups and emergency repair."
+    },
+    {
+      "name": "Boilers and water heaters",
+      "blurb": "Boilers and water heaters are listed on the company site."
+    },
+    {
+      "name": "EV chargers",
+      "blurb": "Car chargers are listed in the site navigation."
+    },
+    {
+      "name": "Commercial service",
+      "blurb": "Commercial service and service agreements are listed on the site."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [
+    {
+      "text": "We have been happy and satisfied customers for decades. This morning our tech, Jeff, arrived for a routine heating checkup. He encountered a number of problems, but remained good-natured and unflustered. And of course, he got us all set up for the winter season. Another terrific tech from a marvelous operation at GPF Heating and Cooling.",
+      "author": "Claire D",
+      "when": "",
+      "source": "Google"
+    }
+  ],
+  "area_lead": "Based in Bethesda, serving the Washington metropolitan area, including DC, Maryland, and Virginia as stated on the site.",
+  "areas": [
+    "Bethesda",
+    "Washington metropolitan area"
+  ],
+  "hours": [
+    [
+      "Monday to Friday",
+      "8:00 AM to 4:30 PM"
+    ],
+    [
+      "Emergency",
+      "24/7 on-call service (as published on the company site)"
+    ]
+  ],
+  "year": "2026",
+  "license_line": "HVACR #4543",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}

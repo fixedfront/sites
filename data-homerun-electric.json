@@ -1,0 +1,61 @@
+{
+  "name": "Homerun Electric",
+  "short_name": "Homerun Electric",
+  "tagline": "Residential and commercial electrical work in Perry Hall",
+  "meta_description": "Residential and commercial electrical services in Perry Hall and Baltimore, Harford, and Howard Counties. 70 Google reviews, 5.0 stars. Call (443) 410-9339.",
+  "phone": "(443) 410-9339",
+  "email": "homerunelectricmd@gmail.com",
+  "address": "4424 Forge Rd, Perry Hall, MD 21128",
+  "headline": "Electrical work in Perry Hall and nearby counties.",
+  "subhead": "An electrical contractor serving Perry Hall and Baltimore, Harford, and Howard Counties. Rated 5.0 from 70 Google reviews.",
+  "rating": "5.0",
+  "review_count": "70",
+  "review_source": "Google",
+  "years": "",
+  "area_short": "Baltimore Co",
+  "trust3_big": [
+    "5.0",
+    "70",
+    "Perry Hall"
+  ],
+  "trust3_small": [
+    "Google rating",
+    "Google reviews",
+    "Based in"
+  ],
+  "services_lead": "Residential and commercial electrical services, including lighting and electric vehicle chargers.",
+  "services": [
+    {
+      "name": "Residential electrical",
+      "blurb": "Residential electrical services, as described on the company site."
+    },
+    {
+      "name": "Lighting",
+      "blurb": "Lighting work listed in the public description and site copy."
+    },
+    {
+      "name": "EV chargers",
+      "blurb": "Electric vehicle chargers are listed among the services."
+    },
+    {
+      "name": "Commercial electrical",
+      "blurb": "Commercial electrical services are mentioned in the listing description."
+    }
+  ],
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "area_lead": "Based in Perry Hall, serving Baltimore, Harford, and Howard Counties.",
+  "areas": [
+    "Perry Hall",
+    "Baltimore County",
+    "Harford County",
+    "Howard County"
+  ],
+  "hours": [],
+  "year": "2026",
+  "license_line": "",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#"
+}
