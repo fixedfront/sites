@@ -1,0 +1,76 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "JEM Heating & Air Conditioning",
+  "short_name": "JEM Heating & Air",
+  "tagline": "Heating and air conditioning in Westminster and Carroll County",
+  "meta_description": "Heating, air conditioning, heat pumps and geothermal in Westminster, MD. 4.8 stars from 33 Birdeye reviews. Call (410) 840-9328.",
+  "phone": "(410) 840-9328",
+  "email": "contact@4jem.com",
+  "address": "150 Airport Drive Unit 1, Westminster, MD 21157",
+  "headline": "Heating and air conditioning in Westminster.",
+  "subhead": "A residential and commercial HVAC company based in Westminster since 1997. Rated 4.8 from 33 Birdeye reviews.",
+  "rating": "4.8",
+  "review_count": "33",
+  "review_source": "Birdeye",
+  "area_short": "Carroll County",
+  "trust3_big": [
+    "4.8",
+    "33",
+    "29"
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    "Years since 1997"
+  ],
+  "services_lead": "Air conditioning, heating, heat pumps, furnaces, boilers, water heaters, indoor air quality and geothermal.",
+  "services": [
+    {
+      "name": "Air conditioning",
+      "blurb": "Air conditioning service and replacement, as listed on the company site."
+    },
+    {
+      "name": "Heating",
+      "blurb": "Heating service and replacement, including gas and oil furnaces and boilers."
+    },
+    {
+      "name": "Heat pumps",
+      "blurb": "Heat pump service and replacement, as listed on the company site."
+    },
+    {
+      "name": "Water heaters",
+      "blurb": "Water heater service and replacement, listed under residential services."
+    },
+    {
+      "name": "Indoor air quality",
+      "blurb": "Humidifiers, electronic air cleaners, UV lights and media air filters."
+    },
+    {
+      "name": "Geothermal",
+      "blurb": "JEM lists itself as a full-service provider of WaterFurnace geothermal products."
+    }
+  ],
+  "area_lead": "Based in Westminster and serving Carroll County.",
+  "areas": [
+    "Westminster",
+    "Carroll County"
+  ],
+  "hours": [
+    [
+      "Mon - Fri",
+      "8:00 AM - 4:30 PM"
+    ],
+    [
+      "Sat & Sun",
+      "Closed"
+    ]
+  ],
+  "license_line": ""
+}
