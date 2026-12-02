@@ -1,52 +1,93 @@
 {
   "name": "All-Air Systems",
   "short_name": "All-Air Systems",
-  "tagline": "Residential heating and air conditioning in the Cockeysville area",
-  "meta_description": "Residential heating and air conditioning service, maintenance and installation. 74 Google reviews, 4.8 stars. Call (410) 877-6100.",
+  "tagline": "Heating and air conditioning in Baltimore, Anne Arundel, and southern Pennsylvania",
+  "meta_description": "Residential heating, air conditioning, geothermal, and water heaters for Baltimore, Anne Arundel, central Maryland, and southern Pennsylvania. Call (410) 877-6100.",
   "phone": "(410) 877-6100",
   "email": "hvac@all-airsystems.com",
-  "address": "18 Lauriann Court, Parkton, MD 21120",
-  "headline": "Residential heating and cooling in the Cockeysville area.",
-  "subhead": "A residential HVAC company listed in Cockeysville/Parkton. Rated 4.8 from 74 Google reviews.",
-  "rating": "4.8",
-  "review_count": "74",
+  "address": "",
+  "headline": "Heating and cooling from Baltimore to Anne Arundel.",
+  "subhead": "Residential heating, air conditioning, geothermal, and water heaters for central Maryland and southern Pennsylvania.",
+  "rating": "",
+  "review_count": "",
   "review_source": "Google",
   "years": "",
-  "area_short": "Baltimore Co",
-  "trust3_big": [
-    "4.8",
-    "74",
-    "Residential"
-  ],
-  "trust3_small": [
-    "Google rating",
-    "Google reviews",
-    "Focus (listing)"
-  ],
-  "services_lead": "Service, maintenance, and installation of residential heating and air conditioning systems, including heat pumps, as described on the public listing.",
+  "area_short": "",
+  "trust3_big": "Baltimore & Anne Arundel",
+  "trust3_small": "Central Maryland and southern Pennsylvania",
+  "services_lead": "Residential heating, air conditioning, boilers, mini-splits, geothermal, and water heaters, plus Comfort Club maintenance plans.",
   "services": [
     {
-      "name": "Residential heating",
-      "blurb": "Residential heating service, maintenance, and installation, per the public listing description."
+      "name": "Heating",
+      "blurb": "Furnaces, heat pumps, and other residential heating, including tune-ups, repair, and installation."
     },
     {
       "name": "Air conditioning",
-      "blurb": "Residential air conditioning service, maintenance, and installation."
+      "blurb": "Air conditioning tune-ups, repair, and installation, including ducted systems. Certified Unico and SpacePak installer."
     },
     {
       "name": "Heat pumps",
-      "blurb": "Heat pumps are among the system types listed in the public description."
+      "blurb": "Heat pump installation, service, and repair."
+    },
+    {
+      "name": "Boilers",
+      "blurb": "Cast iron, steel, and high-efficiency wall-hung boilers, including oil-to-gas conversions and gas lines."
+    },
+    {
+      "name": "Mini-splits",
+      "blurb": "Ductless mini-splits and multi-splits."
+    },
+    {
+      "name": "Geothermal",
+      "blurb": "Geothermal heating and cooling."
+    },
+    {
+      "name": "Water heaters",
+      "blurb": "Tank and tankless water heaters."
+    },
+    {
+      "name": "Comfort Club",
+      "blurb": "Maintenance plans on a quarterly, twice-a-year, or annual schedule."
+    },
+    {
+      "name": "Financing",
+      "blurb": "Payment plans through Sunbit, Service Finance Company, and Clean Energy Credit Union for geothermal projects."
+    },
+    {
+      "name": "Online booking",
+      "blurb": "Book a service time on the company site."
     }
   ],
-  "why_lead": "",
-  "why": [],
-  "reviews": [],
-  "area_lead": "Listed in the Cockeysville/Parkton area of Baltimore County.",
-  "areas": [
-    "Cockeysville",
-    "Parkton"
+  "why_lead": "A locally owned company with offices serving Baltimore and Anne Arundel County.",
+  "why": [
+    {
+      "title": "Baltimore and Anne Arundel",
+      "text": "Locations in Baltimore and Anne Arundel County, serving central Maryland and southern Pennsylvania."
+    },
+    {
+      "title": "Two office numbers",
+      "text": "The contact page lists (410) 877-6100 for the Baltimore office and (410) 584-5030 for the Edgewater office."
+    }
   ],
-  "hours": [],
+  "reviews": [],
+  "area_lead": "Locations in Baltimore and Anne Arundel County, serving central Maryland and southern Pennsylvania.",
+  "areas": [
+    "Baltimore County",
+    "Anne Arundel County",
+    "Howard County",
+    "Harford County",
+    "Central Maryland",
+    "Southern Pennsylvania",
+    "York County",
+    "Cockeysville",
+    "Parkton",
+    "Edgewater",
+    "Tracy's Landing"
+  ],
+  "hours": [
+    ["Monday to Friday", "8:00 AM to 4:00 PM"],
+    ["Emergency", "24/7"]
+  ],
   "year": "2026",
   "license_line": "",
   "checkout_url": "#checkout",

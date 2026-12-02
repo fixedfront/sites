@@ -1,49 +1,69 @@
 {
   "name": "T&T HVAC and Electrical, LLC",
   "short_name": "T&T HVAC and Electrical",
-  "tagline": "HVAC and electrical work in the Washington, D.C. metro area",
-  "meta_description": "HVAC and electrical products and services in the Washington, D.C. metropolitan area. 95 Google reviews, 4.9 stars. Call (301) 233-8509.",
+  "tagline": "HVAC and electrical work in Prince George's County",
+  "meta_description": "HVAC and electrical service in Prince George's County, based in Lanham. Rated 5.0 on Google. Call (301) 233-8509.",
   "phone": "(301) 233-8509",
-  "email": "customerservice@tthvac.com",
-  "address": "3501 Ripplingbrook Court, Mitchellville, MD 20721",
-  "headline": "HVAC and electrical service in the Washington, D.C. area.",
-  "subhead": "An HVAC and electrical company listed in Upper Marlboro/Mitchellville. Rated 4.9 from 95 Google reviews.",
-  "rating": "4.9",
-  "review_count": "95",
+  "email": "info@tthvac.com",
+  "address": "5000 Philadelphia Way, Suite G-18, Lanham, MD 20706",
+  "headline": "HVAC and electrical service in Prince George's County.",
+  "subhead": "Based in Lanham. Rated 5.0 on Google.",
+  "rating": "",
+  "review_count": "",
   "review_source": "Google",
   "years": "",
-  "area_short": "Prince George's",
-  "trust3_big": [
-    "4.9",
-    "95",
-    "PG County"
-  ],
-  "trust3_small": [
-    "Google rating",
-    "Google reviews",
-    "Listed in"
-  ],
-  "services_lead": "HVAC and electrical products and services for families and businesses in the Washington, D.C. metropolitan area, per the public listing description.",
+  "area_short": "Prince George's County",
+  "trust3_big": "Rated 5.0",
+  "trust3_small": "on Google",
+  "services_lead": "Residential and commercial HVAC and electrical work, including generators, preventative maintenance, and financing.",
   "services": [
     {
-      "name": "HVAC",
-      "blurb": "HVAC products and services, per the public listing description."
+      "name": "Residential HVAC",
+      "blurb": "Heating and air conditioning installation, repair, and maintenance for homes. Trane Comfort Specialist."
+    },
+    {
+      "name": "Commercial HVAC",
+      "blurb": "HVAC work for businesses and light commercial properties."
     },
     {
       "name": "Electrical",
-      "blurb": "Electrical products and services, per the public listing description."
+      "blurb": "Residential and commercial wiring, panels, meters, and exterior lighting."
+    },
+    {
+      "name": "Generators",
+      "blurb": "Standby generators, including Generac installation, repair, and maintenance."
+    },
+    {
+      "name": "Preventative maintenance",
+      "blurb": "Maintenance agreements for air conditioning, heating, and generators."
+    },
+    {
+      "name": "Financing",
+      "blurb": "Financing through Wells Fargo Home Projects, Synchrony, and Microf."
     }
   ],
-  "why_lead": "",
-  "why": [],
-  "reviews": [],
-  "area_lead": "Listed in Upper Marlboro/Mitchellville, serving the Washington, D.C. metropolitan area.",
-  "areas": [
-    "Upper Marlboro",
-    "Mitchellville",
-    "Washington, D.C. metro"
+  "why_lead": "A Prince George's County company based at its Lanham office.",
+  "why": [
+    {
+      "title": "Since 2008",
+      "text": "The company says it was established in 2008 and is minority-owned and veteran-owned."
+    },
+    {
+      "title": "Lanham office",
+      "text": "The published office is in Lanham, serving Prince George's County."
+    }
   ],
-  "hours": [],
+  "reviews": [],
+  "area_lead": "Based in Lanham, serving Prince George's County.",
+  "areas": [
+    "Prince George's County",
+    "Lanham"
+  ],
+  "hours": [
+    ["Monday to Friday", "8:00 AM to 5:00 PM"],
+    ["Saturday", "9:00 AM to 3:00 PM"],
+    ["Sunday", "Closed"]
+  ],
   "year": "2026",
   "license_line": "",
   "checkout_url": "#checkout",
