@@ -1,0 +1,63 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "C.E. Abend & Son Plumbing, LLC",
+  "short_name": "Abend Plumbing",
+  "tagline": "Plumbing and water conditioning in New Windsor, MD",
+  "meta_description": "Residential plumbing, water heaters and water conditioning in New Windsor, MD, serving Carroll County. Call (410) 848-0204.",
+  "phone": "(410) 848-0204",
+  "email": "ronabend@verizon.net",
+  "address": "New Windsor, MD",
+  "headline": "Plumbing in New Windsor and Carroll County.",
+  "subhead": "A family-owned and operated plumbing company. Licensed, bonded and insured, with 36 years of combined experience.",
+  "rating": "",
+  "review_count": "",
+  "review_source": "",
+  "area_short": "Carroll County",
+  "trust3_big": [
+    "",
+    "",
+    "36"
+  ],
+  "trust3_small": [
+    "",
+    "",
+    "Years combined experience"
+  ],
+  "services_lead": "General plumbing, water heaters, water conditioning and residential plumbing.",
+  "services": [
+    {
+      "name": "General plumbing",
+      "blurb": "Leak repairs, waterline repairs, and sewer and drain cleaning with video inspections."
+    },
+    {
+      "name": "Water heaters",
+      "blurb": "Water heater installation and repair, as listed on the company site."
+    },
+    {
+      "name": "Water conditioning",
+      "blurb": "Softeners, neutralizers, ultraviolet lights, water filters and nitrate removal."
+    },
+    {
+      "name": "Residential plumbing",
+      "blurb": "Bathroom and kitchen plumbing, new construction, remodeling and repairs."
+    },
+    {
+      "name": "Pumps",
+      "blurb": "Water pumps, jet pumps, sewage ejector pumps and constant pressure water systems."
+    }
+  ],
+  "area_lead": "Based in New Windsor and serving Carroll County.",
+  "areas": [
+    "New Windsor",
+    "Carroll County"
+  ],
+  "hours": [],
+  "license_line": "Licensed, bonded and insured."
+}

@@ -1,0 +1,58 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Comfort Temp Heating & Cooling LLC",
+  "short_name": "Comfort Temp",
+  "tagline": "Heating and cooling in Finksburg, MD",
+  "meta_description": "Heating, cooling, installation and duct fabrication in Finksburg, MD. 4.6 stars from 28 Birdeye reviews. Call (410) 876-1797.",
+  "phone": "(410) 876-1797",
+  "email": "comforttemphvac@yahoo.com",
+  "address": "2960 Old Westminster Pike, Finksburg, MD 21048",
+  "headline": "Heating and cooling in Finksburg.",
+  "subhead": "A family-owned heating and cooling contractor installing and servicing home comfort for over 30 years. Rated 4.6 from 28 Birdeye reviews.",
+  "rating": "4.6",
+  "review_count": "28",
+  "review_source": "Birdeye",
+  "area_short": "Finksburg",
+  "trust3_big": [
+    "4.6",
+    "28",
+    "30+"
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    "Years of experience"
+  ],
+  "services_lead": "Heating, cooling, system installation and custom duct fabrication.",
+  "services": [
+    {
+      "name": "Heating",
+      "blurb": "Heating service, including 24/7 emergency heating repair, as listed on the company site."
+    },
+    {
+      "name": "Cooling",
+      "blurb": "Service for all makes and models of air conditioners, as listed on the company site."
+    },
+    {
+      "name": "Installation",
+      "blurb": "Free estimates on heating and air conditioning system replacements."
+    },
+    {
+      "name": "Duct fabrication",
+      "blurb": "Custom-designed duct fabrication, as listed on the company site."
+    }
+  ],
+  "area_lead": "Based in Finksburg, MD.",
+  "areas": [
+    "Finksburg"
+  ],
+  "hours": [],
+  "license_line": ""
+}

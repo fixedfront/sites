@@ -1,0 +1,65 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Greg C Fryfogle Plumbing & Heating, Inc.",
+  "short_name": "Greg C Fryfogle Plumbing",
+  "tagline": "Plumbing in New Windsor and four counties",
+  "meta_description": "Same-day well pump, water heater, drain and leak repair from New Windsor, MD. Call (410) 875-0300.",
+  "phone": "(410) 875-0300",
+  "email": "theplumber4u@comcast.net",
+  "address": "New Windsor, MD 21776",
+  "headline": "Plumbing in New Windsor, same day.",
+  "subhead": "A full-service plumber serving Carroll, Baltimore, Howard and Frederick counties for over 20 years, working on a quote-first basis.",
+  "rating": "",
+  "review_count": "",
+  "review_source": "",
+  "area_short": "New Windsor",
+  "trust3_big": [
+    "",
+    "",
+    "20+"
+  ],
+  "trust3_small": [
+    "",
+    "",
+    "Years serving four counties"
+  ],
+  "services_lead": "Well pumps, water heaters, drain cleaning, leak repair and bathroom and kitchen work.",
+  "services": [
+    {
+      "name": "Well pumps",
+      "blurb": "Same-day well service, as listed on the company site."
+    },
+    {
+      "name": "Water heaters",
+      "blurb": "Same-day water heater repair and replacement, as listed on the company site."
+    },
+    {
+      "name": "Drain cleaning",
+      "blurb": "Same-day drain cleaning for kitchens and main drains."
+    },
+    {
+      "name": "Leak repair",
+      "blurb": "Same-day leak repairs, from pinhole leaks to burst pipes."
+    },
+    {
+      "name": "Fixtures and renovations",
+      "blurb": "Faucets, toilets, disposals, sump pumps, well tanks, water conditioners and bathroom and kitchen renovations."
+    }
+  ],
+  "area_lead": "Based in New Windsor, serving Carroll, Baltimore, Howard and Frederick counties.",
+  "areas": [
+    "Carroll County",
+    "Baltimore County",
+    "Howard County",
+    "Frederick County"
+  ],
+  "hours": [],
+  "license_line": ""
+}
