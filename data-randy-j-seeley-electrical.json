@@ -1,0 +1,75 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Randy J Seeley Electrical",
+  "short_name": "Randy J Seeley Electrical",
+  "tagline": "Electrical contractors in Taneytown, MD",
+  "meta_description": "Residential, commercial, industrial and agricultural electrical work and Generac generators from Taneytown, MD. 5.0 stars from 41 Birdeye reviews. Call (410) 857-3770.",
+  "phone": "(410) 857-3770",
+  "email": "randyjseeley@gmail.com",
+  "address": "Taneytown, MD",
+  "headline": "Electrical contractors in Taneytown.",
+  "subhead": "Residential, commercial, industrial and agricultural electrical work, with more than 45 years of experience. Rated 5.0 from 41 Birdeye reviews.",
+  "rating": "5.0",
+  "review_count": "41",
+  "review_source": "Birdeye",
+  "area_short": "Carroll County",
+  "trust3_big": [
+    "5.0",
+    "41",
+    "45+"
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    "Years of experience"
+  ],
+  "services_lead": "Residential, commercial, industrial and agricultural electrical work, plus Generac generator sales and service.",
+  "services": [
+    {
+      "name": "Residential electrical",
+      "blurb": "Residential electrical services, as listed on the company site."
+    },
+    {
+      "name": "Commercial electrical",
+      "blurb": "Commercial electrical services, as listed on the company site."
+    },
+    {
+      "name": "Industrial electrical",
+      "blurb": "Industrial electrical services, as listed on the company site."
+    },
+    {
+      "name": "Agricultural electrical",
+      "blurb": "Electrical work for farms and other agricultural businesses."
+    },
+    {
+      "name": "Generac generators",
+      "blurb": "The company site lists it as a Generac certified sales and servicing dealer."
+    }
+  ],
+  "area_lead": "Serving Carroll, Baltimore, Howard and Frederick counties in Maryland and southern Pennsylvania.",
+  "areas": [
+    "Carroll County, MD",
+    "Baltimore County, MD",
+    "Howard County, MD",
+    "Frederick County, MD",
+    "Southern PA"
+  ],
+  "hours": [
+    [
+      "Mon - Fri",
+      "8:30 AM - 5:00 PM"
+    ],
+    [
+      "Sat & Sun",
+      "Closed"
+    ]
+  ],
+  "license_line": ""
+}

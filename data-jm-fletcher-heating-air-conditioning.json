@@ -1,0 +1,66 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "J.M. Fletcher Heating & Air Conditioning, Inc.",
+  "short_name": "J.M. Fletcher",
+  "tagline": "Heating and air conditioning in Mount Airy, MD",
+  "meta_description": "Family-owned heating and air conditioning company in Mount Airy, MD since 1985. Call (301) 829-7980.",
+  "phone": "(301) 829-7980",
+  "email": "jmfletcherhvac@gmail.com",
+  "address": "P.O. Box 684, Mount Airy, MD 21771",
+  "headline": "Heating and air conditioning in Mount Airy.",
+  "subhead": "A family-owned and operated HVAC company established in 1985, with a 1-year labor warranty on all installations.",
+  "rating": "",
+  "review_count": "",
+  "review_source": "",
+  "area_short": "Mount Airy",
+  "trust3_big": [
+    "",
+    "",
+    "41"
+  ],
+  "trust3_small": [
+    "",
+    "",
+    "Years since 1985"
+  ],
+  "services_lead": "Gas furnaces, heat pumps, ductless mini-splits, air conditioners, maintenance contracts and custom duct fabrication.",
+  "services": [
+    {
+      "name": "Gas furnaces",
+      "blurb": "Gas furnace service and installation, as listed on the company site."
+    },
+    {
+      "name": "Heat pumps",
+      "blurb": "Heat pump service and installation, as listed on the company site."
+    },
+    {
+      "name": "Ductless mini-splits",
+      "blurb": "Ductless mini-split systems, as listed on the company site."
+    },
+    {
+      "name": "Air conditioners",
+      "blurb": "Air conditioner service and installation, as listed on the company site."
+    },
+    {
+      "name": "Maintenance contracts",
+      "blurb": "Maintenance contracts, as listed on the company site."
+    },
+    {
+      "name": "Duct fabrication",
+      "blurb": "Custom duct fabrication, as listed on the company site."
+    }
+  ],
+  "area_lead": "Based in Mount Airy, MD.",
+  "areas": [
+    "Mount Airy"
+  ],
+  "hours": [],
+  "license_line": "Licensed, insured and bonded."
+}
