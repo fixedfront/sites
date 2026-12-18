@@ -1,0 +1,76 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Art's Plumbing, Inc.",
+  "short_name": "Art's Plumbing",
+  "tagline": "Master plumber in Smithsburg, MD",
+  "meta_description": "Residential plumbing, pumps and water heater service from Smithsburg, MD. 5.0 stars from 59 Birdeye reviews. Call (301) 416-0504.",
+  "phone": "(301) 416-0504",
+  "email": "info@artsplumbinginc.com",
+  "address": "14041 Tower Rd, Smithsburg, MD 21783",
+  "headline": "Master plumber in Smithsburg.",
+  "subhead": "A family-owned plumbing company with over 40 years of experience. Rated 5.0 from 59 Birdeye reviews.",
+  "rating": "5.0",
+  "review_count": "59",
+  "review_source": "Birdeye",
+  "area_short": "Smithsburg",
+  "trust3_big": [
+    "5.0",
+    "59",
+    "40+"
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    "Years of experience"
+  ],
+  "services_lead": "Residential plumbing, water heaters, water treatment, well pumps, pressure tanks, sump pumps and kitchen and bath remodels.",
+  "services": [
+    {
+      "name": "Residential plumbing",
+      "blurb": "Faucet, toilet, disposal and hose bib repair and replacement, plus winterizing."
+    },
+    {
+      "name": "Water heaters",
+      "blurb": "Water heater service, as listed on the company site."
+    },
+    {
+      "name": "Water treatment",
+      "blurb": "UV light systems, water softeners, acid neutralizers and whole house filtration."
+    },
+    {
+      "name": "Well pumps and pressure tanks",
+      "blurb": "Well pumps, pressure tanks and constant pressure water systems."
+    },
+    {
+      "name": "Sump pumps",
+      "blurb": "Sump pumps, as listed on the company site."
+    },
+    {
+      "name": "Kitchen and bath remodels",
+      "blurb": "Kitchen and bath remodel plumbing, as listed on the company site."
+    }
+  ],
+  "area_lead": "Based in Smithsburg and serving Frederick and Washington counties.",
+  "areas": [
+    "Frederick County",
+    "Washington County"
+  ],
+  "hours": [
+    [
+      "Mon - Fri",
+      "8:00 AM - 4:00 PM"
+    ],
+    [
+      "Sat & Sun",
+      "Closed"
+    ]
+  ],
+  "license_line": "Licensed, registered and insured. MD #7178. Member of the Frederick County Master Plumbers Association."
+}

@@ -1,0 +1,68 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Hometown Heating and Cooling",
+  "short_name": "Hometown Heating & Cooling",
+  "tagline": "Heating and cooling in Grasonville, MD",
+  "meta_description": "Family-owned heating and cooling in Grasonville, MD, serving the Eastern Shore and Annapolis area. 5.0 stars from 65 Birdeye reviews. Call (410) 739-7379.",
+  "phone": "(410) 739-7379",
+  "email": "john@myhometownhvac.com",
+  "address": "321 Saddler Rd, Grasonville, MD 21638",
+  "headline": "Heating and cooling in Grasonville.",
+  "subhead": "A family-owned HVAC contractor serving the Chesapeake Bay area for over 20 years. Rated 5.0 from 65 Birdeye reviews.",
+  "rating": "5.0",
+  "review_count": "65",
+  "review_source": "Birdeye",
+  "area_short": "Grasonville",
+  "trust3_big": [
+    "5.0",
+    "65",
+    "20+"
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    "Years serving the Bay area"
+  ],
+  "services_lead": "Heat pumps, furnaces, ductless mini-splits, central air conditioning, indoor air quality and maintenance agreements.",
+  "services": [
+    {
+      "name": "Heat pumps",
+      "blurb": "Heat pump systems for heating, cooling and humidity control, as listed on the company site."
+    },
+    {
+      "name": "Furnaces",
+      "blurb": "Gas and electric furnace replacement and service, as listed on the company site."
+    },
+    {
+      "name": "Ductless mini-splits",
+      "blurb": "Ductless mini-split systems, as listed on the company site."
+    },
+    {
+      "name": "Central air conditioning",
+      "blurb": "Central air conditioning, as listed on the Birdeye profile."
+    },
+    {
+      "name": "Indoor air quality",
+      "blurb": "Indoor air quality service, as listed on the company site."
+    },
+    {
+      "name": "Maintenance agreements",
+      "blurb": "Quarterly and semi-annual tune-ups and preventative maintenance, with priority after-hours service."
+    }
+  ],
+  "area_lead": "Based in Grasonville and serving Maryland's Eastern Shore and the Annapolis area.",
+  "areas": [
+    "Grasonville",
+    "Eastern Shore",
+    "Annapolis area"
+  ],
+  "hours": [],
+  "license_line": ""
+}

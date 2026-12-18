@@ -1,0 +1,67 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Lund Plumbing",
+  "short_name": "Lund Plumbing",
+  "tagline": "Plumbing in Stevensville, MD",
+  "meta_description": "Residential and commercial plumbing from Stevensville, MD, with 24-hour emergency service. 5.0 stars from 61 Birdeye reviews. Call (443) 223-4488.",
+  "phone": "(443) 223-4488",
+  "email": "lund@lundplumbing.com",
+  "address": "2405 Love Point Rd, Stevensville, MD 21666",
+  "headline": "Plumbing in Stevensville.",
+  "subhead": "A family-owned plumbing business on Maryland's Eastern Shore with more than 45 years of combined experience. Rated 5.0 from 61 Birdeye reviews.",
+  "rating": "5.0",
+  "review_count": "61",
+  "review_source": "Birdeye",
+  "area_short": "Stevensville",
+  "trust3_big": [
+    "5.0",
+    "61",
+    "45+"
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    "Years combined experience"
+  ],
+  "services_lead": "Residential and commercial plumbing, from faucet installs to double check valve assemblies, with 24-hour emergency service.",
+  "services": [
+    {
+      "name": "Residential plumbing",
+      "blurb": "Residential plumbing, from a simple faucet installation up, as listed on the company site."
+    },
+    {
+      "name": "Commercial plumbing",
+      "blurb": "Commercial plumbing, including 10-inch double check valve assembly installation."
+    },
+    {
+      "name": "24-hour emergency service",
+      "blurb": "24-hour service is available, as listed on the company site."
+    },
+    {
+      "name": "Free quotes",
+      "blurb": "Free quotes on request, as listed on the company site."
+    }
+  ],
+  "area_lead": "Based in Stevensville and serving Queen Anne's, Anne Arundel, Kent, Talbot and Caroline counties and more.",
+  "areas": [
+    "Queen Anne's County",
+    "Anne Arundel County",
+    "Kent County",
+    "Talbot County",
+    "Caroline County"
+  ],
+  "hours": [
+    [
+      "Mon - Sun",
+      "7:00 AM - 5:00 PM"
+    ]
+  ],
+  "license_line": ""
+}
