@@ -1,0 +1,68 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Deep Creek Lake HVAC Solutions",
+  "short_name": "Deep Creek Lake HVAC",
+  "tagline": "Heating and air conditioning in Oakland, MD",
+  "meta_description": "Heating, air conditioning and ventilation installation and service from Oakland, MD. 4.9 stars from 56 Birdeye reviews. Call (240) 321-6677.",
+  "phone": "(240) 321-6677",
+  "email": "dclhvacllc@gmail.com",
+  "address": "1430 Wilson Rd, Oakland, MD 21550",
+  "headline": "Heating and air conditioning in Oakland.",
+  "subhead": "A family-owned HVAC company since 2014, licensed in Maryland and West Virginia. Rated 4.9 from 56 Birdeye reviews.",
+  "rating": "4.9",
+  "review_count": "56",
+  "review_source": "Birdeye",
+  "area_short": "Oakland",
+  "trust3_big": [
+    "4.9",
+    "56",
+    "12"
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    "Years since 2014"
+  ],
+  "services_lead": "Furnaces, air conditioners, heat pumps, mini-splits, hydronic heat, thermostats, duct cleaning and dryer vent cleaning.",
+  "services": [
+    {
+      "name": "Furnaces",
+      "blurb": "Gas, oil and electric furnaces, as listed on the company site."
+    },
+    {
+      "name": "Air conditioning",
+      "blurb": "Packaged and split system air conditioners, as listed on the company site."
+    },
+    {
+      "name": "Heat pumps",
+      "blurb": "Conventional and geothermal heat pumps, plus ductless mini-split units."
+    },
+    {
+      "name": "Hydronic heat",
+      "blurb": "Boilers, baseboard heat, radiant heat and snow melt systems."
+    },
+    {
+      "name": "Accessories and controls",
+      "blurb": "Humidifiers, air cleaners, dehumidifiers, UV lights and smart thermostats."
+    },
+    {
+      "name": "Duct and dryer vent cleaning",
+      "blurb": "Duct cleaning and dryer vent cleaning, as listed on the company site."
+    }
+  ],
+  "area_lead": "Based in Oakland, MD and serving residential and commercial customers in Maryland and West Virginia.",
+  "areas": [
+    "Oakland, MD",
+    "Maryland",
+    "West Virginia"
+  ],
+  "hours": [],
+  "license_line": "Licensed in Maryland and West Virginia, fully insured and bonded."
+}

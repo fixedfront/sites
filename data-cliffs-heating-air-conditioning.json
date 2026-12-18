@@ -1,0 +1,69 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Cliffs Heating & Air Conditioning",
+  "short_name": "Cliffs HVAC",
+  "tagline": "Heating and air conditioning in Mechanicsville, MD",
+  "meta_description": "Residential and light commercial heating and air conditioning in Southern Maryland. 4.8 stars from 58 Birdeye reviews. Call (301) 884-8167.",
+  "phone": "(301) 884-8167",
+  "email": "office@cliffshvac.com",
+  "address": "27763 Baptist Church Rd, Suite 101, Mechanicsville, MD 20659",
+  "headline": "Heating and air conditioning in Mechanicsville.",
+  "subhead": "Residential and light commercial heating and air conditioning for over 25 years. Rated 4.8 from 58 Birdeye reviews.",
+  "rating": "4.8",
+  "review_count": "58",
+  "review_source": "Birdeye",
+  "area_short": "Southern Maryland",
+  "trust3_big": [
+    "4.8",
+    "58",
+    "25+"
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    "Years of experience"
+  ],
+  "services_lead": "Heating, air conditioning, indoor air quality, maintenance, new and remodel installs, duct fabrication and duct cleaning.",
+  "services": [
+    {
+      "name": "Heating",
+      "blurb": "Heating repair and service agreements, as listed on the company site."
+    },
+    {
+      "name": "Air conditioning",
+      "blurb": "Repair of all makes, models and types of cooling systems, light commercial to zoned residential."
+    },
+    {
+      "name": "Indoor air quality",
+      "blurb": "Indoor air quality products and services, as listed on the company site."
+    },
+    {
+      "name": "HVAC maintenance",
+      "blurb": "Maintenance, as listed on the company site."
+    },
+    {
+      "name": "New residential and remodeling",
+      "blurb": "New residential and remodeling installs, as listed on the company site."
+    },
+    {
+      "name": "Duct fabrication and cleaning",
+      "blurb": "A duct fabrication shop and duct cleaning, as listed on the company site."
+    }
+  ],
+  "area_lead": "Based in Mechanicsville and serving Calvert, Charles, Prince George's and St. Mary's counties.",
+  "areas": [
+    "Calvert County",
+    "Charles County",
+    "Prince George's County",
+    "St. Mary's County"
+  ],
+  "hours": [],
+  "license_line": ""
+}

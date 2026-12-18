@@ -1,0 +1,66 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Lynch Plumbing LLC",
+  "short_name": "Lynch Plumbing",
+  "tagline": "Plumbing in Ocean City, MD",
+  "meta_description": "Residential and commercial plumbing repair and installation in Ocean City, MD. 5.0 stars from 91 Birdeye reviews. Call (410) 726-0064.",
+  "phone": "(410) 726-0064",
+  "email": "lynchplumbing1@yahoo.com",
+  "address": "Ocean City, MD",
+  "headline": "Plumbing in Ocean City.",
+  "subhead": "Residential and commercial plumbing, licensed and insured in Maryland and Delaware. Rated 5.0 from 91 Birdeye reviews.",
+  "rating": "5.0",
+  "review_count": "91",
+  "review_source": "Birdeye",
+  "area_short": "Ocean City",
+  "trust3_big": [
+    "5.0",
+    "91",
+    ""
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    ""
+  ],
+  "services_lead": "Water heaters, leak detection, bathroom remodels, fixtures, drains and underground water and sewer lines.",
+  "services": [
+    {
+      "name": "Water heaters",
+      "blurb": "Water heater replacements and repair, as listed on the company site."
+    },
+    {
+      "name": "Leak detection",
+      "blurb": "Leak detection and water supply and drainage repairs."
+    },
+    {
+      "name": "Bathroom remodels",
+      "blurb": "Shower, tub, faucet and toilet replacements and repairs."
+    },
+    {
+      "name": "Garbage disposals",
+      "blurb": "Garbage disposal replacements, as listed on the company site."
+    },
+    {
+      "name": "Underground water and sewer",
+      "blurb": "Underground water and sewer replacements and repairs."
+    },
+    {
+      "name": "New construction",
+      "blurb": "Plumbing for residential and new construction."
+    }
+  ],
+  "area_lead": "Based in Ocean City, MD.",
+  "areas": [
+    "Ocean City"
+  ],
+  "hours": [],
+  "license_line": "Licensed and insured in Maryland and Delaware."
+}

@@ -1,0 +1,62 @@
+{
+  "year": "2026",
+  "checkout_url": "#checkout",
+  "call_url": "mailto:hello@fixedfront.com",
+  "form_endpoint": "#",
+  "why_lead": "",
+  "why": [],
+  "reviews": [],
+  "years": "",
+  "name": "Elite Roof Builders LLC",
+  "short_name": "Elite Roof Builders",
+  "tagline": "Roofing, siding and gutters in Waldorf, MD",
+  "meta_description": "Roofing, siding, gutters and doors from Waldorf, MD. 5.0 stars from 101 Birdeye reviews. Call (240) 260-0099.",
+  "phone": "(240) 260-0099",
+  "email": "eliteroofbuilders@gmail.com",
+  "address": "14 Irongate Dr, Ste D, Waldorf, MD 20602",
+  "headline": "Roofing and exteriors in Waldorf.",
+  "subhead": "General contracting for roofs, siding, gutters and doors, with free onsite estimates. Rated 5.0 from 101 Birdeye reviews.",
+  "rating": "5.0",
+  "review_count": "101",
+  "review_source": "Birdeye",
+  "area_short": "Waldorf",
+  "trust3_big": [
+    "5.0",
+    "101",
+    ""
+  ],
+  "trust3_small": [
+    "Birdeye rating",
+    "Birdeye reviews",
+    ""
+  ],
+  "services_lead": "Roofing, siding, gutters, doors and storm damage repair.",
+  "services": [
+    {
+      "name": "Roofing",
+      "blurb": "Roof installation and replacement, as listed on the company site."
+    },
+    {
+      "name": "Siding",
+      "blurb": "Siding repair and replacement in vinyl, engineered wood and fiber cement."
+    },
+    {
+      "name": "Gutters",
+      "blurb": "Gutter replacement for broken gutters."
+    },
+    {
+      "name": "Doors and windows",
+      "blurb": "Replacement doors and windows for homes and businesses."
+    },
+    {
+      "name": "Storm damage",
+      "blurb": "The company site lists storm damage specialists and free onsite estimates."
+    }
+  ],
+  "area_lead": "Based in Waldorf, MD.",
+  "areas": [
+    "Waldorf"
+  ],
+  "hours": [],
+  "license_line": "MHIC #155563."
+}
